@@ -14037,8 +14037,8 @@
   },
   {
     "date": "2026-11-28",
-    "recorded_at": "2026-11-28T17:04:27Z",
-    "total_jobs": 6439,
+    "recorded_at": "2026-11-28T19:45:54Z",
+    "total_jobs": 6438,
     "companies_with_jobs": 98,
     "comparable_jobs": {
       "adobe:workday": 19,
@@ -14105,6 +14105,7 @@
       "morgan-stanley:workday": 27,
       "netflix:eightfold": 50,
       "notion:ashby": 28,
+      "nvidia:custom_nvidia": 82,
       "oliver-wyman:workday": 2,
       "openai:ashby": 348,
       "oracle:oracle_hcm": 516,
@@ -14148,6 +14149,6 @@
       "writer:ashby": 8,
       "zoom:workday": 4
     },
-    "failed_sources": 1
+    "failed_sources": 0
   }
 ]

@@ -1,15 +1,13 @@
 {
-  "last_updated": "2026-11-28T07:09:07Z",
-  "last_attempted": "2026-11-28T07:09:07Z",
-  "sync_status": "partial",
-  "total_jobs": 6425,
+  "last_updated": "2026-11-28T17:04:27Z",
+  "last_attempted": "2026-11-28T17:04:27Z",
+  "sync_status": "success",
+  "total_jobs": 6439,
   "big_tech_jobs": 736,
-  "fresh_24h_jobs": 7,
-  "sources_synced": 5,
-  "sources_attempted": 6,
-  "sources_failed": 1,
-  "failed_companies": [
-    "nvidia"
-  ],
-  "full_description_jobs": 6411
+  "fresh_24h_jobs": 20,
+  "sources_synced": 86,
+  "sources_attempted": 86,
+  "sources_failed": 0,
+  "failed_companies": [],
+  "full_description_jobs": 6428
 }

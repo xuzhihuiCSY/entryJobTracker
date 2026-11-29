@@ -9,10 +9,10 @@
     "sync_priority": 1,
     "active_job_count": 51,
     "full_description_count": 51,
-    "last_attempted": "2026-11-29T06:41:21Z",
+    "last_attempted": "2026-11-29T20:13:03Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-11-29T06:41:21Z"
+    "last_synced": "2026-11-29T20:13:03Z"
   },
   {
     "name": "Apple",
@@ -24,10 +24,10 @@
     "sync_priority": 1,
     "active_job_count": 11,
     "full_description_count": 11,
-    "last_attempted": "2026-11-29T06:41:21Z",
+    "last_attempted": "2026-11-29T20:13:03Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-11-29T06:41:21Z"
+    "last_synced": "2026-11-29T20:13:03Z"
   },
   {
     "name": "ByteDance",
@@ -54,10 +54,10 @@
     "sync_priority": 1,
     "active_job_count": 175,
     "full_description_count": 175,
-    "last_attempted": "2026-11-29T06:41:21Z",
+    "last_attempted": "2026-11-29T20:13:03Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-11-29T06:41:21Z"
+    "last_synced": "2026-11-29T20:13:03Z"
   },
   {
     "name": "Meta",
@@ -67,12 +67,12 @@
     "source_type": "custom_meta",
     "enabled": true,
     "sync_priority": 1,
-    "active_job_count": 28,
-    "full_description_count": 28,
-    "last_attempted": "2026-11-29T06:41:21Z",
+    "active_job_count": 29,
+    "full_description_count": 29,
+    "last_attempted": "2026-11-29T20:13:03Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-11-29T06:41:21Z"
+    "last_synced": "2026-11-29T20:13:03Z"
   },
   {
     "name": "Microsoft",
@@ -84,10 +84,10 @@
     "sync_priority": 1,
     "active_job_count": 5,
     "full_description_count": 5,
-    "last_attempted": "2026-11-29T06:41:21Z",
+    "last_attempted": "2026-11-29T20:13:03Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-11-29T06:41:21Z"
+    "last_synced": "2026-11-29T20:13:03Z"
   },
   {
     "name": "NVIDIA",
@@ -97,12 +97,12 @@
     "source_type": "custom_nvidia",
     "enabled": true,
     "sync_priority": 1,
-    "active_job_count": 82,
-    "full_description_count": 82,
-    "last_attempted": "2026-11-29T06:41:21Z",
+    "active_job_count": 83,
+    "full_description_count": 83,
+    "last_attempted": "2026-11-29T20:13:03Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-11-29T06:41:21Z"
+    "last_synced": "2026-11-29T20:13:03Z"
   },
   {
     "name": "Adobe",

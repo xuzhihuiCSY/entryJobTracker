@@ -7,12 +7,12 @@
     "source_type": "custom_amazon",
     "enabled": true,
     "sync_priority": 1,
-    "active_job_count": 56,
-    "full_description_count": 56,
-    "last_attempted": "2026-12-02T01:47:54Z",
+    "active_job_count": 58,
+    "full_description_count": 58,
+    "last_attempted": "2026-12-03T06:43:21Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-02T01:47:54Z"
+    "last_synced": "2026-12-03T06:43:21Z"
   },
   {
     "name": "Apple",
@@ -22,12 +22,12 @@
     "source_type": "custom_apple",
     "enabled": true,
     "sync_priority": 1,
-    "active_job_count": 15,
-    "full_description_count": 13,
-    "last_attempted": "2026-12-02T01:47:54Z",
+    "active_job_count": 16,
+    "full_description_count": 16,
+    "last_attempted": "2026-12-03T06:43:21Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-02T01:47:54Z"
+    "last_synced": "2026-12-03T06:43:21Z"
   },
   {
     "name": "ByteDance",
@@ -52,12 +52,12 @@
     "source_type": "custom_google",
     "enabled": true,
     "sync_priority": 1,
-    "active_job_count": 175,
-    "full_description_count": 175,
-    "last_attempted": "2026-12-02T01:47:54Z",
+    "active_job_count": 170,
+    "full_description_count": 170,
+    "last_attempted": "2026-12-03T06:43:21Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-02T01:47:54Z"
+    "last_synced": "2026-12-03T06:43:21Z"
   },
   {
     "name": "Meta",
@@ -69,10 +69,10 @@
     "sync_priority": 1,
     "active_job_count": 27,
     "full_description_count": 27,
-    "last_attempted": "2026-12-02T01:47:54Z",
+    "last_attempted": "2026-12-03T06:43:21Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-02T01:47:54Z"
+    "last_synced": "2026-12-03T06:43:21Z"
   },
   {
     "name": "Microsoft",
@@ -82,12 +82,12 @@
     "source_type": "custom_microsoft",
     "enabled": true,
     "sync_priority": 1,
-    "active_job_count": 2,
-    "full_description_count": 2,
-    "last_attempted": "2026-12-02T01:47:54Z",
+    "active_job_count": 1,
+    "full_description_count": 1,
+    "last_attempted": "2026-12-03T06:43:21Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-02T01:47:54Z"
+    "last_synced": "2026-12-03T06:43:21Z"
   },
   {
     "name": "NVIDIA",
@@ -97,12 +97,12 @@
     "source_type": "custom_nvidia",
     "enabled": true,
     "sync_priority": 1,
-    "active_job_count": 82,
-    "full_description_count": 82,
-    "last_attempted": "2026-12-02T01:47:54Z",
+    "active_job_count": 85,
+    "full_description_count": 85,
+    "last_attempted": "2026-12-03T06:43:21Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-02T01:47:54Z"
+    "last_synced": "2026-12-03T06:43:21Z"
   },
   {
     "name": "Adobe",

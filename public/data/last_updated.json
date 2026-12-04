@@ -1,16 +1,13 @@
 {
-  "last_updated": "2026-12-04T17:14:12Z",
-  "last_attempted": "2026-12-04T17:14:12Z",
-  "sync_status": "partial",
-  "total_jobs": 6045,
-  "big_tech_jobs": 737,
-  "fresh_24h_jobs": 149,
-  "sources_synced": 84,
-  "sources_attempted": 86,
-  "sources_failed": 2,
-  "failed_companies": [
-    "cisco",
-    "cursor"
-  ],
-  "full_description_jobs": 6033
+  "last_updated": "2026-12-04T20:33:33Z",
+  "last_attempted": "2026-12-04T20:33:33Z",
+  "sync_status": "success",
+  "total_jobs": 6049,
+  "big_tech_jobs": 741,
+  "fresh_24h_jobs": 165,
+  "sources_synced": 6,
+  "sources_attempted": 6,
+  "sources_failed": 0,
+  "failed_companies": [],
+  "full_description_jobs": 6037
 }

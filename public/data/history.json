@@ -14958,8 +14958,8 @@
   },
   {
     "date": "2026-12-06",
-    "recorded_at": "2026-12-06T17:22:03Z",
-    "total_jobs": 6067,
+    "recorded_at": "2026-12-06T20:09:45Z",
+    "total_jobs": 6066,
     "companies_with_jobs": 96,
     "comparable_jobs": {
       "adobe:workday": 22,
@@ -15001,7 +15001,7 @@
       "gitlab:greenhouse": 29,
       "glean:greenhouse": 37,
       "goldman-sachs:goldman_sachs": 26,
-      "google:custom_google": 177,
+      "google:custom_google": 175,
       "hp:workday": 9,
       "hubspot:greenhouse": 8,
       "hudson-river-trading:greenhouse": 29,
@@ -15018,7 +15018,7 @@
       "mars:workday": 1,
       "mastercard:workday": 0,
       "mckinsey:mckinsey": 16,
-      "meta:custom_meta": 28,
+      "meta:custom_meta": 29,
       "microsoft:custom_microsoft": 4,
       "modal:ashby": 16,
       "mongodb:greenhouse": 59,

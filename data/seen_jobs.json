@@ -366649,5 +366649,188 @@
   },
   "nvidia-jr2029414": {
     "first_seen": "2026-12-07T07:19:17Z"
+  },
+  "openai-13aea5c2-b971-48a7-8e8a-c105afd6c2ef": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "cloudflare-8447399": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "cloudflare-8448412": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "snowflake-c777f6ca-09f5-477c-80d9-39d5e677de83": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "snowflake-b857b13c-238c-4f98-811b-c879113061b8": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "snowflake-84a3407e-a18c-4c1c-bd74-8e57dbf71c8b": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "snowflake-9303d19f-cf79-4ec3-a071-23130e0f76d4": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "notion-6cc63b00-3a79-4f34-ae85-7b7283ecbf1d": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "gitlab-8970034002": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "adobe-r173587": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "oracle-353162": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "oracle-352616": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "oracle-352099": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "oracle-352905": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "roblox-8386818": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "roblox-8407613": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "mongodb-8446433": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "mongodb-8443438": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "mongodb-8439327": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "waymo-8458009": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "waymo-8458106": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "airbnb-8458256": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "perplexity-aafb1cde-3545-4c6f-ac57-6a8d462199c3": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "uber-305144": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "doordash-8457382": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "pinterest-8430338": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "pinterest-8400488": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "pinterest-8443043": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "reddit-8445428": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "cisco-2031104": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "cisco-2031102": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "paypal-r0139260": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "amd-108435": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "amd-107776": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "amd-107808": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "amd-106819": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "amd-106786": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "qualcomm-3099845": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "qualcomm-3100484": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "morgan-stanley-jr037440": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "roche-202612-131475": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "roche-202612-131457": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "roche-202612-131439": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "roche-202612-131432": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "ibm-148204": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "ibm-147905": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "hp-3171504": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "capital-one-104307396672": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "capital-one-104307396656": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "capital-one-104306378032": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "capital-one-104306377936": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "capital-one-104306377872": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "capital-one-104306377824": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "capital-one-104306377712": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "capital-one-104306377680": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "capital-one-104306377456": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "capital-one-104303465472": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "capital-one-104297316784": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "capital-one-104297316640": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "capital-one-104263661872": {
+    "first_seen": "2026-12-07T22:01:22Z"
+  },
+  "together-ai-5312346007": {
+    "first_seen": "2026-12-07T22:01:22Z"
   }
 }

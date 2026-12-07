@@ -234,10 +234,10 @@
     "sync_priority": 3,
     "active_job_count": 0,
     "full_description_count": 0,
-    "last_attempted": "2026-11-30T22:07:21Z",
+    "last_attempted": "2026-12-07T22:36:48Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-11-30T22:07:21Z"
+    "last_synced": "2026-12-07T22:36:48Z"
   },
   {
     "name": "Bank of America",
@@ -247,12 +247,12 @@
     "source_type": "bank_of_america",
     "enabled": true,
     "sync_priority": 3,
-    "active_job_count": 24,
-    "full_description_count": 22,
-    "last_attempted": "2026-11-30T22:07:21Z",
+    "active_job_count": 23,
+    "full_description_count": 23,
+    "last_attempted": "2026-12-07T22:36:48Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-11-30T22:07:21Z"
+    "last_synced": "2026-12-07T22:36:48Z"
   },
   {
     "name": "Barclays",
@@ -382,12 +382,12 @@
     "source_type": "talentbrew",
     "enabled": true,
     "sync_priority": 3,
-    "active_job_count": 20,
-    "full_description_count": 20,
-    "last_attempted": "2026-11-30T22:07:21Z",
+    "active_job_count": 29,
+    "full_description_count": 29,
+    "last_attempted": "2026-12-07T22:36:48Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-11-30T22:07:21Z"
+    "last_synced": "2026-12-07T22:36:48Z"
   },
   {
     "name": "Cloudflare",
@@ -502,12 +502,12 @@
     "source_type": "avature",
     "enabled": true,
     "sync_priority": 3,
-    "active_job_count": 32,
-    "full_description_count": 32,
-    "last_attempted": "2026-11-30T22:07:21Z",
+    "active_job_count": 38,
+    "full_description_count": 38,
+    "last_attempted": "2026-12-07T22:36:48Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-11-30T22:07:21Z"
+    "last_synced": "2026-12-07T22:36:48Z"
   },
   {
     "name": "Discord",
@@ -577,12 +577,12 @@
     "source_type": "successfactors",
     "enabled": true,
     "sync_priority": 3,
-    "active_job_count": 84,
-    "full_description_count": 84,
-    "last_attempted": "2026-11-30T22:07:21Z",
+    "active_job_count": 85,
+    "full_description_count": 85,
+    "last_attempted": "2026-12-07T22:36:48Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-11-30T22:07:21Z"
+    "last_synced": "2026-12-07T22:36:48Z"
   },
   {
     "name": "Figma",
@@ -652,12 +652,12 @@
     "source_type": "goldman_sachs",
     "enabled": true,
     "sync_priority": 3,
-    "active_job_count": 26,
-    "full_description_count": 25,
-    "last_attempted": "2026-11-30T22:07:21Z",
+    "active_job_count": 23,
+    "full_description_count": 22,
+    "last_attempted": "2026-12-07T22:36:48Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-11-30T22:07:21Z"
+    "last_synced": "2026-12-07T22:36:48Z"
   },
   {
     "name": "HP",
@@ -787,12 +787,12 @@
     "source_type": "oracle_hcm",
     "enabled": true,
     "sync_priority": 3,
-    "active_job_count": 505,
-    "full_description_count": 505,
-    "last_attempted": "2026-11-30T22:07:21Z",
+    "active_job_count": 496,
+    "full_description_count": 496,
+    "last_attempted": "2026-12-07T22:36:48Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-11-30T22:07:21Z"
+    "last_synced": "2026-12-07T22:36:48Z"
   },
   {
     "name": "KPMG",
@@ -802,12 +802,12 @@
     "source_type": "kpmg",
     "enabled": true,
     "sync_priority": 3,
-    "active_job_count": 42,
-    "full_description_count": 42,
-    "last_attempted": "2026-11-30T22:07:21Z",
+    "active_job_count": 44,
+    "full_description_count": 44,
+    "last_attempted": "2026-12-07T22:36:48Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-11-30T22:07:21Z"
+    "last_synced": "2026-12-07T22:36:48Z"
   },
   {
     "name": "L'Oreal",
@@ -819,10 +819,10 @@
     "sync_priority": 3,
     "active_job_count": 0,
     "full_description_count": 0,
-    "last_attempted": "2026-11-30T22:07:21Z",
+    "last_attempted": "2026-12-07T22:36:48Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-11-30T22:07:21Z"
+    "last_synced": "2026-12-07T22:36:48Z"
   },
   {
     "name": "Linear",
@@ -892,12 +892,12 @@
     "source_type": "mckinsey",
     "enabled": true,
     "sync_priority": 3,
-    "active_job_count": 16,
-    "full_description_count": 16,
-    "last_attempted": "2026-11-30T22:07:21Z",
+    "active_job_count": 18,
+    "full_description_count": 18,
+    "last_attempted": "2026-12-07T22:36:48Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-11-30T22:07:21Z"
+    "last_synced": "2026-12-07T22:36:48Z"
   },
   {
     "name": "Modal",
@@ -984,10 +984,10 @@
     "sync_priority": 3,
     "active_job_count": 2,
     "full_description_count": 2,
-    "last_attempted": "2026-11-30T22:07:21Z",
+    "last_attempted": "2026-12-07T22:36:48Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-11-30T22:07:21Z"
+    "last_synced": "2026-12-07T22:36:48Z"
   },
   {
     "name": "OpenAI",
@@ -1134,10 +1134,10 @@
     "sync_priority": 3,
     "active_job_count": 3,
     "full_description_count": 3,
-    "last_attempted": "2026-11-30T22:07:21Z",
+    "last_attempted": "2026-12-07T22:36:48Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-11-30T22:07:21Z"
+    "last_synced": "2026-12-07T22:36:48Z"
   },
   {
     "name": "Qualcomm",
@@ -1207,12 +1207,12 @@
     "source_type": "rippling",
     "enabled": true,
     "sync_priority": 3,
-    "active_job_count": 60,
-    "full_description_count": 60,
-    "last_attempted": "2026-11-30T22:07:21Z",
+    "active_job_count": 62,
+    "full_description_count": 62,
+    "last_attempted": "2026-12-07T22:36:48Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-11-30T22:07:21Z"
+    "last_synced": "2026-12-07T22:36:48Z"
   },
   {
     "name": "Robinhood",
@@ -1417,12 +1417,12 @@
     "source_type": "oracle_hcm",
     "enabled": true,
     "sync_priority": 3,
-    "active_job_count": 42,
-    "full_description_count": 42,
-    "last_attempted": "2026-11-30T22:07:21Z",
+    "active_job_count": 44,
+    "full_description_count": 44,
+    "last_attempted": "2026-12-07T22:36:48Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-11-30T22:07:21Z"
+    "last_synced": "2026-12-07T22:36:48Z"
   },
   {
     "name": "The Coca-Cola Company",
@@ -1492,12 +1492,12 @@
     "source_type": "ubs",
     "enabled": true,
     "sync_priority": 3,
-    "active_job_count": 8,
-    "full_description_count": 8,
-    "last_attempted": "2026-11-30T22:07:21Z",
+    "active_job_count": 9,
+    "full_description_count": 9,
+    "last_attempted": "2026-12-07T22:36:48Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-11-30T22:07:21Z"
+    "last_synced": "2026-12-07T22:36:48Z"
   },
   {
     "name": "Unilever",

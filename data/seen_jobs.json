@@ -367351,5 +367351,242 @@
   },
   "nvidia-jr2030919": {
     "first_seen": "2026-12-08T17:56:32Z"
+  },
+  "openai-95e2b31d-8b07-4b66-8e17-8204743447f2": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "openai-34fdab9b-0b07-44ae-a924-b700afdcde1d": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "cloudflare-8448304": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "cloudflare-8439590": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "snowflake-2cdae7d2-7886-4739-b9fe-3b3565ba65d1": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "snowflake-875b5512-fefb-4ffb-9062-d6c6c8655d76": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "snowflake-5b9e3174-088d-4531-b018-09e5e521247d": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "vercel-6282412004": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "plaid-9d0d825c-08be-4460-82f1-ef464029d588": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "adobe-r173582": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "oracle-351169": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "oracle-350138": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "oracle-353158": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "oracle-353296": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "oracle-353217": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "oracle-352524": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "oracle-353188": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "oracle-353333": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "bytedance-7714139341548554501": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "roblox-8259968": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "roblox-8259970": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "mongodb-8462950": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "mongodb-8463005": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "mongodb-8463009": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "mongodb-8463012": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "waymo-8464008": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "waymo-8042296": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "modal-b803aa07-a634-4424-b131-0fc27ff29db5": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "modal-e2524dd4-da40-47ce-9626-6d9778258a2e": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "uber-303599": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "uber-305890": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "uber-305990": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "uber-306008": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "uber-305884": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "uber-306015": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "instacart-8458414": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "instacart-8458413": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "pinterest-7494656": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "pinterest-8402429": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "reddit-8444915": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "snap-r0047695": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "salesforce-jr371284": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "paypal-r0139321": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "paypal-r0139304": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "amd-109263": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "amd-102468": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "amd-93016": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "amd-101111": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "qualcomm-3099837": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "qualcomm-3099585": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "qualcomm-3099737": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "netflix-jr42662": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "apollo-global-management-r255384": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "ibm-146472": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "dell-297772": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "hp-3170971": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "visa-ref091151w": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "capital-one-104350116416": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "capital-one-104348884784": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "capital-one-104348884672": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "capital-one-104348884528": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "capital-one-104348884496": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "capital-one-104348884368": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "capital-one-104348884304": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "capital-one-104348884144": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "capital-one-104339561728": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "capital-one-102008895248": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "capital-one-101318745776": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "capital-one-100994299072": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "capital-one-104316916048": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "capital-one-104316915200": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "capital-one-104316915152": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "capital-one-104316915040": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "capital-one-104316914336": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "capital-one-104316913952": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "capital-one-104316913472": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "capital-one-101273104496": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "benchling-76fd6ef4-7b35-4985-8eb4-5f5e004824eb": {
+    "first_seen": "2026-12-08T20:42:17Z"
+  },
+  "verkada-5319199007": {
+    "first_seen": "2026-12-08T20:42:17Z"
   }
 }

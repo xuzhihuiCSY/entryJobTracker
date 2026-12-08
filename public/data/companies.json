@@ -37,12 +37,12 @@
     "source_type": "bytedance",
     "enabled": true,
     "sync_priority": 2,
-    "active_job_count": 375,
-    "full_description_count": 375,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "active_job_count": 376,
+    "full_description_count": 376,
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Google",
@@ -112,12 +112,12 @@
     "source_type": "workday",
     "enabled": true,
     "sync_priority": 2,
-    "active_job_count": 22,
-    "full_description_count": 22,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "active_job_count": 23,
+    "full_description_count": 23,
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Affirm",
@@ -129,10 +129,10 @@
     "sync_priority": 2,
     "active_job_count": 19,
     "full_description_count": 19,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Airbnb",
@@ -142,12 +142,12 @@
     "source_type": "greenhouse",
     "enabled": true,
     "sync_priority": 2,
-    "active_job_count": 45,
-    "full_description_count": 45,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "active_job_count": 42,
+    "full_description_count": 42,
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Airtable",
@@ -159,10 +159,10 @@
     "sync_priority": 2,
     "active_job_count": 0,
     "full_description_count": 0,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "AMD",
@@ -172,12 +172,12 @@
     "source_type": "custom_amd",
     "enabled": true,
     "sync_priority": 2,
-    "active_job_count": 213,
-    "full_description_count": 213,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "active_job_count": 212,
+    "full_description_count": 212,
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Anthropic",
@@ -189,10 +189,10 @@
     "sync_priority": 2,
     "active_job_count": 6,
     "full_description_count": 6,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Apollo Global Management",
@@ -202,12 +202,12 @@
     "source_type": "workday",
     "enabled": true,
     "sync_priority": 2,
-    "active_job_count": 1,
-    "full_description_count": 1,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "active_job_count": 2,
+    "full_description_count": 2,
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Asana",
@@ -219,10 +219,10 @@
     "sync_priority": 2,
     "active_job_count": 7,
     "full_description_count": 7,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Bain & Company",
@@ -262,12 +262,12 @@
     "source_type": "workday",
     "enabled": true,
     "sync_priority": 2,
-    "active_job_count": 2,
-    "full_description_count": 2,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "active_job_count": 3,
+    "full_description_count": 3,
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Benchling",
@@ -279,10 +279,10 @@
     "sync_priority": 2,
     "active_job_count": 14,
     "full_description_count": 14,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "BlackRock",
@@ -294,10 +294,10 @@
     "sync_priority": 2,
     "active_job_count": 17,
     "full_description_count": 17,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Boston Consulting Group",
@@ -309,10 +309,10 @@
     "sync_priority": 2,
     "active_job_count": 8,
     "full_description_count": 0,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Capital One",
@@ -322,12 +322,12 @@
     "source_type": "talentbrew",
     "enabled": true,
     "sync_priority": 2,
-    "active_job_count": 192,
-    "full_description_count": 192,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "active_job_count": 196,
+    "full_description_count": 196,
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "CarGurus",
@@ -339,10 +339,10 @@
     "sync_priority": 2,
     "active_job_count": 20,
     "full_description_count": 20,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Cisco",
@@ -352,12 +352,12 @@
     "source_type": "workday",
     "enabled": true,
     "sync_priority": 2,
-    "active_job_count": 11,
-    "full_description_count": 11,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "active_job_count": 10,
+    "full_description_count": 10,
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Citadel",
@@ -397,12 +397,12 @@
     "source_type": "greenhouse",
     "enabled": true,
     "sync_priority": 2,
-    "active_job_count": 155,
-    "full_description_count": 155,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "active_job_count": 157,
+    "full_description_count": 157,
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Cohere",
@@ -414,10 +414,10 @@
     "sync_priority": 2,
     "active_job_count": 12,
     "full_description_count": 12,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Coinbase",
@@ -429,10 +429,10 @@
     "sync_priority": 2,
     "active_job_count": 0,
     "full_description_count": 0,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Cursor",
@@ -444,7 +444,7 @@
     "sync_priority": 2,
     "active_job_count": 12,
     "full_description_count": 12,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "failed",
     "last_error": "HTTPError (HTTP 404)",
     "last_synced": "2026-11-30T21:34:58Z"
@@ -457,12 +457,12 @@
     "source_type": "greenhouse",
     "enabled": true,
     "sync_priority": 2,
-    "active_job_count": 153,
-    "full_description_count": 153,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "active_job_count": 149,
+    "full_description_count": 149,
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Datadog",
@@ -474,10 +474,10 @@
     "sync_priority": 2,
     "active_job_count": 42,
     "full_description_count": 42,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Dell Technologies",
@@ -487,12 +487,12 @@
     "source_type": "oracle_hcm",
     "enabled": true,
     "sync_priority": 2,
-    "active_job_count": 9,
-    "full_description_count": 9,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "active_job_count": 10,
+    "full_description_count": 10,
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Deloitte",
@@ -519,10 +519,10 @@
     "sync_priority": 2,
     "active_job_count": 10,
     "full_description_count": 10,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "DoorDash",
@@ -532,12 +532,12 @@
     "source_type": "greenhouse",
     "enabled": true,
     "sync_priority": 2,
-    "active_job_count": 93,
-    "full_description_count": 93,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "active_job_count": 94,
+    "full_description_count": 94,
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Dropbox",
@@ -549,10 +549,10 @@
     "sync_priority": 2,
     "active_job_count": 0,
     "full_description_count": 0,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Duolingo",
@@ -564,10 +564,10 @@
     "sync_priority": 2,
     "active_job_count": 18,
     "full_description_count": 18,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "EY",
@@ -594,10 +594,10 @@
     "sync_priority": 2,
     "active_job_count": 0,
     "full_description_count": 0,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Ford",
@@ -607,12 +607,12 @@
     "source_type": "oracle_hcm",
     "enabled": true,
     "sync_priority": 2,
-    "active_job_count": 73,
-    "full_description_count": 73,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "active_job_count": 71,
+    "full_description_count": 71,
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "GitLab",
@@ -624,10 +624,10 @@
     "sync_priority": 2,
     "active_job_count": 29,
     "full_description_count": 29,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Glean",
@@ -639,10 +639,10 @@
     "sync_priority": 2,
     "active_job_count": 37,
     "full_description_count": 37,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Goldman Sachs",
@@ -669,10 +669,10 @@
     "sync_priority": 2,
     "active_job_count": 10,
     "full_description_count": 10,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "HubSpot",
@@ -684,10 +684,10 @@
     "sync_priority": 2,
     "active_job_count": 9,
     "full_description_count": 9,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Hudson River Trading",
@@ -697,12 +697,12 @@
     "source_type": "greenhouse",
     "enabled": true,
     "sync_priority": 2,
-    "active_job_count": 29,
-    "full_description_count": 29,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "active_job_count": 28,
+    "full_description_count": 28,
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "IBM",
@@ -712,12 +712,12 @@
     "source_type": "ibm",
     "enabled": true,
     "sync_priority": 2,
-    "active_job_count": 107,
-    "full_description_count": 107,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "active_job_count": 104,
+    "full_description_count": 104,
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Instacart",
@@ -727,12 +727,12 @@
     "source_type": "greenhouse",
     "enabled": true,
     "sync_priority": 2,
-    "active_job_count": 23,
-    "full_description_count": 23,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "active_job_count": 22,
+    "full_description_count": 22,
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Intel",
@@ -744,10 +744,10 @@
     "sync_priority": 2,
     "active_job_count": 1,
     "full_description_count": 1,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Jane Street",
@@ -759,10 +759,10 @@
     "sync_priority": 2,
     "active_job_count": 43,
     "full_description_count": 43,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Johnson & Johnson",
@@ -772,12 +772,12 @@
     "source_type": "workday",
     "enabled": true,
     "sync_priority": 2,
-    "active_job_count": 10,
-    "full_description_count": 10,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "active_job_count": 8,
+    "full_description_count": 8,
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "JPMorgan Chase",
@@ -834,10 +834,10 @@
     "sync_priority": 2,
     "active_job_count": 4,
     "full_description_count": 4,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Lyft",
@@ -849,10 +849,10 @@
     "sync_priority": 2,
     "active_job_count": 18,
     "full_description_count": 18,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Mars",
@@ -864,10 +864,10 @@
     "sync_priority": 2,
     "active_job_count": 0,
     "full_description_count": 0,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Mastercard",
@@ -879,10 +879,10 @@
     "sync_priority": 2,
     "active_job_count": 0,
     "full_description_count": 0,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "McKinsey & Company",
@@ -907,12 +907,12 @@
     "source_type": "ashby",
     "enabled": true,
     "sync_priority": 2,
-    "active_job_count": 16,
-    "full_description_count": 16,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "active_job_count": 18,
+    "full_description_count": 18,
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "MongoDB",
@@ -922,12 +922,12 @@
     "source_type": "greenhouse",
     "enabled": true,
     "sync_priority": 2,
-    "active_job_count": 61,
-    "full_description_count": 61,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "active_job_count": 60,
+    "full_description_count": 60,
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Morgan Stanley",
@@ -937,12 +937,12 @@
     "source_type": "workday",
     "enabled": true,
     "sync_priority": 2,
-    "active_job_count": 31,
-    "full_description_count": 31,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "active_job_count": 30,
+    "full_description_count": 30,
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Netflix",
@@ -954,10 +954,10 @@
     "sync_priority": 2,
     "active_job_count": 51,
     "full_description_count": 51,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Notion",
@@ -969,10 +969,10 @@
     "sync_priority": 2,
     "active_job_count": 26,
     "full_description_count": 26,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Oliver Wyman",
@@ -999,10 +999,10 @@
     "sync_priority": 2,
     "active_job_count": 346,
     "full_description_count": 346,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Oracle",
@@ -1012,12 +1012,12 @@
     "source_type": "oracle_hcm",
     "enabled": true,
     "sync_priority": 2,
-    "active_job_count": 522,
-    "full_description_count": 522,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "active_job_count": 530,
+    "full_description_count": 530,
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Palantir",
@@ -1029,10 +1029,10 @@
     "sync_priority": 2,
     "active_job_count": 122,
     "full_description_count": 122,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "PayPal",
@@ -1042,12 +1042,12 @@
     "source_type": "workday",
     "enabled": true,
     "sync_priority": 2,
-    "active_job_count": 56,
-    "full_description_count": 56,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "active_job_count": 57,
+    "full_description_count": 57,
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "PepsiCo",
@@ -1057,12 +1057,12 @@
     "source_type": "radancy",
     "enabled": true,
     "sync_priority": 2,
-    "active_job_count": 6,
-    "full_description_count": 6,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "active_job_count": 7,
+    "full_description_count": 7,
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Perplexity",
@@ -1074,10 +1074,10 @@
     "sync_priority": 2,
     "active_job_count": 51,
     "full_description_count": 51,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Pinterest",
@@ -1087,12 +1087,12 @@
     "source_type": "greenhouse",
     "enabled": true,
     "sync_priority": 2,
-    "active_job_count": 123,
-    "full_description_count": 123,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "active_job_count": 117,
+    "full_description_count": 117,
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Plaid",
@@ -1102,12 +1102,12 @@
     "source_type": "ashby",
     "enabled": true,
     "sync_priority": 2,
-    "active_job_count": 54,
-    "full_description_count": 54,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "active_job_count": 56,
+    "full_description_count": 56,
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Procter & Gamble",
@@ -1119,10 +1119,10 @@
     "sync_priority": 2,
     "active_job_count": 0,
     "full_description_count": 0,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "PwC",
@@ -1147,12 +1147,12 @@
     "source_type": "custom_qualcomm",
     "enabled": true,
     "sync_priority": 2,
-    "active_job_count": 214,
-    "full_description_count": 214,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "active_job_count": 215,
+    "full_description_count": 215,
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Ramp",
@@ -1164,10 +1164,10 @@
     "sync_priority": 2,
     "active_job_count": 46,
     "full_description_count": 46,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Reddit",
@@ -1177,12 +1177,12 @@
     "source_type": "greenhouse",
     "enabled": true,
     "sync_priority": 2,
-    "active_job_count": 92,
-    "full_description_count": 92,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "active_job_count": 93,
+    "full_description_count": 93,
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Replit",
@@ -1194,10 +1194,10 @@
     "sync_priority": 2,
     "active_job_count": 19,
     "full_description_count": 19,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Rippling",
@@ -1222,12 +1222,12 @@
     "source_type": "greenhouse",
     "enabled": true,
     "sync_priority": 2,
-    "active_job_count": 68,
-    "full_description_count": 68,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "active_job_count": 67,
+    "full_description_count": 67,
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Roblox",
@@ -1237,12 +1237,12 @@
     "source_type": "greenhouse",
     "enabled": true,
     "sync_priority": 2,
-    "active_job_count": 178,
-    "full_description_count": 178,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "active_job_count": 179,
+    "full_description_count": 179,
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Roche",
@@ -1254,10 +1254,10 @@
     "sync_priority": 2,
     "active_job_count": 12,
     "full_description_count": 12,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Roland Berger",
@@ -1269,10 +1269,10 @@
     "sync_priority": 2,
     "active_job_count": 0,
     "full_description_count": 0,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Salesforce",
@@ -1284,10 +1284,10 @@
     "sync_priority": 2,
     "active_job_count": 9,
     "full_description_count": 9,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Samsara",
@@ -1297,12 +1297,12 @@
     "source_type": "greenhouse",
     "enabled": true,
     "sync_priority": 2,
-    "active_job_count": 47,
-    "full_description_count": 47,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "active_job_count": 46,
+    "full_description_count": 46,
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Scale AI",
@@ -1314,10 +1314,10 @@
     "sync_priority": 2,
     "active_job_count": 67,
     "full_description_count": 67,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "ServiceNow",
@@ -1329,10 +1329,10 @@
     "sync_priority": 2,
     "active_job_count": 0,
     "full_description_count": 0,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Sigma Computing",
@@ -1344,10 +1344,10 @@
     "sync_priority": 2,
     "active_job_count": 34,
     "full_description_count": 34,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Snap",
@@ -1357,12 +1357,12 @@
     "source_type": "workday",
     "enabled": true,
     "sync_priority": 2,
-    "active_job_count": 4,
-    "full_description_count": 4,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "active_job_count": 5,
+    "full_description_count": 5,
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Snowflake",
@@ -1372,12 +1372,12 @@
     "source_type": "ashby",
     "enabled": true,
     "sync_priority": 2,
-    "active_job_count": 135,
-    "full_description_count": 135,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "active_job_count": 134,
+    "full_description_count": 134,
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Stripe",
@@ -1389,10 +1389,10 @@
     "sync_priority": 2,
     "active_job_count": 6,
     "full_description_count": 6,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Tesla",
@@ -1432,12 +1432,12 @@
     "source_type": "workday",
     "enabled": true,
     "sync_priority": 2,
-    "active_job_count": 7,
-    "full_description_count": 7,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "active_job_count": 9,
+    "full_description_count": 9,
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Together AI",
@@ -1449,10 +1449,10 @@
     "sync_priority": 2,
     "active_job_count": 63,
     "full_description_count": 63,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Two Sigma",
@@ -1464,10 +1464,10 @@
     "sync_priority": 2,
     "active_job_count": 31,
     "full_description_count": 31,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Uber",
@@ -1477,12 +1477,12 @@
     "source_type": "custom_uber",
     "enabled": true,
     "sync_priority": 2,
-    "active_job_count": 167,
-    "full_description_count": 167,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "active_job_count": 170,
+    "full_description_count": 170,
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "UBS",
@@ -1509,10 +1509,10 @@
     "sync_priority": 2,
     "active_job_count": 0,
     "full_description_count": 0,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Valve",
@@ -1524,10 +1524,10 @@
     "sync_priority": 2,
     "active_job_count": 7,
     "full_description_count": 7,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Vercel",
@@ -1539,10 +1539,10 @@
     "sync_priority": 2,
     "active_job_count": 21,
     "full_description_count": 21,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Verkada",
@@ -1554,10 +1554,10 @@
     "sync_priority": 2,
     "active_job_count": 93,
     "full_description_count": 93,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Visa",
@@ -1569,10 +1569,10 @@
     "sync_priority": 2,
     "active_job_count": 37,
     "full_description_count": 37,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Waymo",
@@ -1582,12 +1582,12 @@
     "source_type": "greenhouse",
     "enabled": true,
     "sync_priority": 2,
-    "active_job_count": 145,
-    "full_description_count": 145,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "active_job_count": 147,
+    "full_description_count": 147,
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Wells Fargo",
@@ -1597,12 +1597,12 @@
     "source_type": "workday",
     "enabled": true,
     "sync_priority": 2,
-    "active_job_count": 8,
-    "full_description_count": 8,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "active_job_count": 6,
+    "full_description_count": 6,
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Writer",
@@ -1614,10 +1614,10 @@
     "sync_priority": 2,
     "active_job_count": 8,
     "full_description_count": 8,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   },
   {
     "name": "Zoom",
@@ -1627,11 +1627,11 @@
     "source_type": "workday",
     "enabled": true,
     "sync_priority": 2,
-    "active_job_count": 6,
-    "full_description_count": 6,
-    "last_attempted": "2026-12-07T22:01:22Z",
+    "active_job_count": 4,
+    "full_description_count": 4,
+    "last_attempted": "2026-12-08T20:42:17Z",
     "sync_status": "success",
     "last_error": "",
-    "last_synced": "2026-12-07T22:01:22Z"
+    "last_synced": "2026-12-08T20:42:17Z"
   }
 ]

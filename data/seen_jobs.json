@@ -367768,5 +367768,524 @@
   },
   "apple-200698597-0836": {
     "first_seen": "2026-12-09T20:19:44Z"
+  },
+  "openai-ef488192-5cf6-4935-a7cf-9fda0c246638": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "openai-afbb911e-31db-4cfc-959a-87bbe8912f09": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "openai-c33a5bc3-208f-4691-9c6d-8c672ea82fc8": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "cloudflare-8431131": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "cloudflare-8470305": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "snowflake-826a07d2-ed38-4861-9442-8e687d9ba061": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "snowflake-cc7fedac-7dbd-4fc6-a54a-451010726911": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "snowflake-0feab5e1-6c73-4fe6-818f-22abfc064c14": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "snowflake-aed3879e-4337-469d-ae9a-97c9fd308f9a": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "snowflake-50618cb1-bd34-4b5b-99b1-dd51a4a3c457": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "snowflake-bdfa43b2-c989-4e7b-a0f6-7481ae9271ba": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "snowflake-a5363c05-6def-43d1-9491-d7acea0061cf": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "snowflake-58937cf4-7faf-4c91-9004-8b68bcb6a733": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "snowflake-39edc34d-fe15-47f5-a785-f527074362ba": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "snowflake-adcfbd9c-cd74-42a8-93ba-f0109d8b08f9": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "notion-a44f0b68-2840-4fe6-ab39-72fa3797ece4": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "notion-f6181a34-210c-4b75-b7db-97042b76a8da": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "gitlab-8952867002": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "gitlab-8965449002": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-353442": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-353379": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-353376": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-353339": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-353476": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-353459": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-304428": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-352519": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-352084": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-353407": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-352069": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-352364": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-353198": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-353231": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-353232": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-353368": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-353324": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-353325": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-353246": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-352991": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-352992": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-352990": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-353011": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-352999": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-353012": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-353051": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-353026": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-353029": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-353027": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-353046": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-353047": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-352985": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-353070": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-353067": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-353086": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-352765": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-352155": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-352114": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-352088": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-352079": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-352087": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-352059": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-351246": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "oracle-352123": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "bytedance-7716613823698241797": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "bytedance-7717152533458979125": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "bytedance-7717151597931776309": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "databricks-8978977002": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "roblox-8440676": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "roblox-8397870": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "roblox-8440682": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "roblox-8394812": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "roblox-8286836": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "mongodb-8440513": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "mongodb-8413989": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "mongodb-8435729": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "waymo-8465430": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "waymo-8458879": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "scale-ai-4761519005": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "scale-ai-4761821005": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "uber-304964": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "uber-305876": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "uber-304440": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "uber-305047": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "doordash-8467172": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "instacart-8469346": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "instacart-8469344": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "pinterest-8399949": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "pinterest-8413811": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "pinterest-8464429": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "reddit-8460614": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "reddit-8460679": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "reddit-8460600": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "reddit-8460571": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "salesforce-jr368970": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "cisco-2033636": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "paypal-r0139611": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "paypal-r0139612": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "paypal-r0139517": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "paypal-r0139378": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "robinhood-8438502": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "robinhood-8458185": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "amd-109855": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "amd-97578": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "amd-105531": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "amd-86271": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "qualcomm-3087693": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "qualcomm-3095691": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "qualcomm-3100664": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "netflix-jr44026": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "ibm-148101": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "ibm-133139": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "ibm-146424": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "dell-303332": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "dell-303396": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "hp-3170361": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "visa-ref090616w": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "coca-cola-r-149746": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "palantir-f28561f3-58a8-459e-a709-779db6b4beb5": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-99867464128": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-104401061280": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-104401060448": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-104401059920": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-104391394752": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-104391394288": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-104390295456": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-104390295248": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-104390294976": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-104390294832": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-104390294672": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-104390294400": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-104390294064": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-104390294016": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-104359540960": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-101629590304": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-101284107232": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-101053670816": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-101053670688": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-100994300480": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-104362834560": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-104359541072": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-104359541024": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-104359540976": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-104359540912": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-104359540896": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-104359540720": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-104359540640": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-104359540624": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-104359540608": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-104359540560": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-104359540256": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-104359540016": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-104359539968": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-104359539840": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-104359539472": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-102221099088": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-101237316144": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-101237315888": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-101237315840": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-101237315552": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-101053670560": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-101042091648": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-101042091440": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "capital-one-101042091344": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "benchling-1d4fdb83-de22-49b2-b275-2401e450232f": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "together-ai-5313666007": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "ford-75285": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "ford-75252": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "ford-73969": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "ford-74546": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "verkada-5322111007": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "verkada-5213832007": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "verkada-5321096007": {
+    "first_seen": "2026-12-09T23:36:16Z"
+  },
+  "verkada-5321594007": {
+    "first_seen": "2026-12-09T23:36:16Z"
   }
 }

@@ -19,6 +19,16 @@
     "fetch_error": "ValueError",
     "fetch_error_code": null
   },
+  "bcg-60260": {
+    "text": "We are expanding our team: The Information Security Senior Director leads enterprise cybersecurity strategy and federal compliance for BCG Federal, overseeing a dedicated cyber team and ensuring robust security controls. Ideal candidates bring extensive IT security experience and proven leadership in defense or national security environments.",
+    "status": "summary",
+    "fetched_at": "",
+    "source_url": "https://experiencedtalent.bcg.com/careerhub/explore/jobs/790318980388?post_onboarding_pid=790318980388&show_apply=1&profile_type=candidate&customredirect=1&utm_source=Phenom",
+    "parser_version": 1,
+    "last_attempted": "2026-12-11T01:48:03Z",
+    "fetch_error": "ValueError",
+    "fetch_error_code": null
+  },
   "bcg-58119": {
     "text": "Join us as a Manager, Cybersecurity at BCG Platinion, where you will drive innovative cybersecurity solutions and lead transformation initiatives. You will analyze cybersecurity standards, develop strategies, and collaborate with cross-functional teams. Ideal candidates bring extensive cybersecurity expertise and experience in consulting or management.",
     "status": "summary",

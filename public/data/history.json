@@ -15762,15 +15762,15 @@
   },
   {
     "date": "2026-12-13",
-    "recorded_at": "2026-12-13T00:23:37Z",
-    "total_jobs": 6121,
+    "recorded_at": "2026-12-13T12:42:52Z",
+    "total_jobs": 6120,
     "companies_with_jobs": 97,
     "comparable_jobs": {
       "adobe:workday": 20,
       "affirm:greenhouse": 20,
       "airbnb:greenhouse": 45,
       "airtable:greenhouse": 0,
-      "amazon:custom_amazon": 68,
+      "amazon:custom_amazon": 67,
       "amd:custom_amd": 211,
       "anthropic:greenhouse": 8,
       "apollo-global-management:workday": 2,

@@ -369289,5 +369289,320 @@
   },
   "microsoft-1970393557136543": {
     "first_seen": "2026-12-14T07:32:32Z"
+  },
+  "openai-b3b0d1b8-80f3-41af-89f5-f5dbac039411": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "openai-28b4adae-e920-4de6-accf-78cb978558fa": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "openai-6fd4c9f4-2599-4017-aed6-de901c9b1a62": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "openai-9e1a3c73-62bc-41b6-a485-7779dc8cc176": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "openai-0da7a34f-b2c8-40ec-8dbf-2063842d458b": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "openai-d2389bb3-5c37-46cb-b171-855193b7f149": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "openai-e9551d67-d247-483f-8e5b-1d6002ce9f3a": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "openai-c9aff6b7-bded-405f-bd43-b12d24a35b7b": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "openai-e0064896-6918-4b6c-8e85-13f13fecbde8": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "ramp-fd7189e2-dd3d-49af-a98a-7869a91f0bb1": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "ramp-8fda0ec7-e19f-4407-94b8-e1d2cfabdff1": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "oracle-353848": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "oracle-353487": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "oracle-353870": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "oracle-353882": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "oracle-353897": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "oracle-353873": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "oracle-353899": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "oracle-353066": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "oracle-353069": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "oracle-353887": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "oracle-353631": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "oracle-353237": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "oracle-352052": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "oracle-351615": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "oracle-353709": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "bytedance-7718138113172654389": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "bytedance-7718138051155560757": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "bytedance-7718138000688875829": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "bytedance-7718135371729586485": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "bytedance-7718131213848332549": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "databricks-8984329002": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "roblox-8438941": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "datadog-8485523": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "mongodb-8457293": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "samsara-8478587": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "samsara-8430056": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "samsara-8412267": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "samsara-8430147": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "samsara-8478589": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "airbnb-8470346": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "scale-ai-4764248005": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "lyft-8985801002": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "lyft-8985681002": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "doordash-8484679": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "instacart-8477668": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "instacart-8477852": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "pinterest-8444348": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "pinterest-8470797": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "pinterest-8130614": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "pinterest-8130619": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "pinterest-8475845": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "pinterest-8438893": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "pinterest-8454917": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "pinterest-8434999": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "pinterest-8427652": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "salesforce-jr371709": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "paypal-r0139778": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "paypal-r0139676": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "paypal-r0139798": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "robinhood-8477846": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "robinhood-8477813": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "robinhood-8477820": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "robinhood-8477816": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "robinhood-8477909": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "robinhood-8477890": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "amd-111906": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "amd-110549": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "amd-108666": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "qualcomm-3100314": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "qualcomm-3100872": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "netflix-jr44024": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "wells-fargo-r-592457": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "wells-fargo-r-592456": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "johnson-and-johnson-r-115824": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "ibm-136514": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "dell-303339": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "dell-303302": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "dell-303263": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "palantir-8ed92b23-7e85-4659-84fb-87229d35632c": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "capital-one-104620105696": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "capital-one-104617054064": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "capital-one-104613599872": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "capital-one-104613599616": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "capital-one-104613599600": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "capital-one-104613599280": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "capital-one-104613599120": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "capital-one-104602892160": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "capital-one-104602892064": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "capital-one-104602892000": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "capital-one-104602891840": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "capital-one-104602891712": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "capital-one-104602891648": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "capital-one-104602891456": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "capital-one-104594222528": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "capital-one-104594222432": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "capital-one-101840066400": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "capital-one-101042091632": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "capital-one-101869908752": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "ford-75374": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "ford-75259": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "ford-75038": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "ford-74901": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "two-sigma-14449": {
+    "first_seen": "2026-12-15T05:27:26Z"
+  },
+  "two-sigma-14453": {
+    "first_seen": "2026-12-15T05:27:26Z"
   }
 }

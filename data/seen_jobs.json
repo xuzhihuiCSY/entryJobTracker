@@ -370927,5 +370927,233 @@
   },
   "meta-a1kie0000003awbuaa": {
     "first_seen": "2026-12-17T12:42:00Z"
+  },
+  "cloudflare-8495498": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "cloudflare-8487897": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "cloudflare-8493747": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "snowflake-598fc9c7-9d2d-4b94-8557-80b3cdfd76d3": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "adobe-r173591": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "oracle-353679": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "oracle-354525": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "oracle-354114": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "oracle-354327": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "oracle-354094": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "oracle-353996": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "oracle-354086": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "oracle-353994": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "oracle-353997": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "oracle-354097": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "oracle-354098": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "oracle-353990": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "oracle-353895": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "oracle-353607": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "oracle-353689": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "oracle-353624": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "databricks-8987604002": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "roblox-8445237": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "roblox-8431246": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "mongodb-8474780": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "airbnb-8496968": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "writer-dae023a4-e1cf-4153-bc09-626d84f622a7": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "uber-305791": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "uber-305880": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "uber-304866": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "uber-306174": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "lyft-8982324002": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "doordash-8496930": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "instacart-8488275": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "salesforce-jr365753": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "cisco-2029636": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "paypal-r0139464": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "robinhood-8477149": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "robinhood-8469234": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "robinhood-8469457": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "robinhood-8477118": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "robinhood-8469647": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "robinhood-8469593": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "robinhood-8477136": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "robinhood-8477132": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "robinhood-8469412": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "robinhood-8477126": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "robinhood-8477099": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "robinhood-8469399": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "robinhood-8469242": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "robinhood-8469139": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "robinhood-8469448": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "robinhood-8469740": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "amd-105701": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "amd-106393": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "amd-107247": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "netflix-jr44094": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "wells-fargo-r-593007": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "wells-fargo-r-593012": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "wells-fargo-r-593279": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "wells-fargo-r-592483": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "wells-fargo-r-592484": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "wells-fargo-r-593283": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "wells-fargo-r-592479": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "palantir-3fad64c5-8560-483b-a73e-c34dec2fda7b": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "capital-one-104720056640": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "capital-one-104720056048": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "capital-one-104697882656": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "capital-one-104697882592": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "capital-one-104697881968": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "capital-one-101633008704": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "capital-one-101137609088": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "benchling-23329cd4-9160-4ada-ae28-ce45449a2618": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "benchling-036ce141-6461-4a5c-9a4f-4b3c2652fd7a": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "together-ai-5326799007": {
+    "first_seen": "2026-12-17T15:16:10Z"
+  },
+  "ford-75194": {
+    "first_seen": "2026-12-17T15:16:10Z"
   }
 }

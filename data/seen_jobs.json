@@ -371317,5 +371317,260 @@
   },
   "google-73519194280207046": {
     "first_seen": "2026-12-18T12:18:35Z"
+  },
+  "openai-3403e819-6b6b-4127-abf2-027d28dcee23": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "openai-ee38846e-d933-4711-a406-892c3872833e": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "openai-e9a498f6-957c-4a46-921f-da7353baeef1": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "openai-bf959f6d-6542-45ca-9aee-44d51832b37a": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "openai-1feb4383-2671-43f1-8ab6-6b06e63104ef": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "openai-d40e865d-d400-4ff6-a0d1-4b621689723a": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "openai-e7562d50-063b-498e-a834-a8ff067e3b3e": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "openai-5bc13791-4083-4ad9-98a3-db868876ddec": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "cloudflare-8495452": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "plaid-c169026e-3f8c-4d9e-a2cd-55f52eddca9b": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "notion-f1c9385c-3be2-4f91-afdf-dadf302b5fe5": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "oracle-353982": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "oracle-354707": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "oracle-354657": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "oracle-352977": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "oracle-353968": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "oracle-354596": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "oracle-354326": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "oracle-354325": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "oracle-354324": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "oracle-354634": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "oracle-354203": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "oracle-354313": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "oracle-353852": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "oracle-353610": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "oracle-352767": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "oracle-352165": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "oracle-351612": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "oracle-351617": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "oracle-354117": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "oracle-354256": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "oracle-354257": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "oracle-353614": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "oracle-350171": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "zoom-r19909": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "databricks-8969901002": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "roblox-8347779": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "roblox-8440816": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "roblox-8348625": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "mongodb-8486016": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "samsara-8429945": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "samsara-8430045": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "samsara-8498750": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "airbnb-8495674": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "modal-60632beb-2b6d-4c21-a7aa-2905c6b42fc0": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "uber-306231": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "uber-305644": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "lyft-8988738002": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "lyft-8989165002": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "instacart-8499296": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "instacart-8499294": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "pinterest-8474621": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "reddit-8316020": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "cisco-2031815": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "cisco-2031817": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "cisco-2031818": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "cisco-2031816": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "qualcomm-3100703": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "qualcomm-3101221": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "netflix-jr44172": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "netflix-jr44168": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "morgan-stanley-pt-jr047572": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "wells-fargo-r-593252": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "wells-fargo-r-592478": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "wells-fargo-r-592739": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "wells-fargo-r-592196": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "ibm-150054": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "ibm-149772": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "capital-one-104762700624": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "capital-one-96216661216": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "capital-one-104742272336": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "capital-one-104739074544": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "capital-one-104739074272": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "capital-one-104739073664": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "capital-one-104729617856": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "capital-one-104729617808": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "capital-one-104728332208": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "capital-one-102167797520": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "capital-one-101704950176": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "benchling-9237ae3a-a25e-443b-b4f4-d40c40d6cb78": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "together-ai-5330232007": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "ford-75461": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "ford-75938": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "ford-75945": {
+    "first_seen": "2026-12-18T15:11:48Z"
+  },
+  "verkada-5083834007": {
+    "first_seen": "2026-12-18T15:11:48Z"
   }
 }

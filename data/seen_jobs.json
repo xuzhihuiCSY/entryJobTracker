@@ -372589,5 +372589,179 @@
   },
   "google-106950154560381638": {
     "first_seen": "2026-12-23T13:26:17Z"
+  },
+  "openai-44bea54b-dcf0-4176-85c6-29e739c711f3": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "cloudflare-8476821": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "cloudflare-8510106": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "cloudflare-8506859": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "cloudflare-8508389": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "cloudflare-8506881": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "cloudflare-8465758": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "cloudflare-8510090": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "gitlab-8974523002": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "oracle-355004": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "oracle-355271": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "oracle-350946": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "oracle-355086": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "oracle-355154": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "oracle-349126": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "oracle-355173": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "oracle-355168": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "oracle-355161": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "oracle-355203": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "oracle-355080": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "oracle-355017": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "oracle-354345": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "oracle-354179": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "oracle-355121": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "databricks-8997347002": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "databricks-8783416002": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "waymo-8508232": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "waymo-8489731": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "lyft-8995781002": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "lyft-8995808002": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "doordash-8510190": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "doordash-8507237": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "instacart-8509099": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "instacart-8509125": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "pinterest-8403647": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "pinterest-8473816": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "pinterest-8499452": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "paypal-r0139684": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "paypal-r0139324": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "robinhood-8502582": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "robinhood-8506238": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "robinhood-8506240": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "qualcomm-3099216": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "qualcomm-3101485": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "qualcomm-3100465": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "netflix-jr44235": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "morgan-stanley-pt-jr047574": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "wells-fargo-r-593518": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "johnson-and-johnson-r-116346": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "ibm-149370": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "ibm-150789": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "visa-ref091784w": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "visa-ref091725w": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "capital-one-104934213744": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "capital-one-104933077488": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "capital-one-104933076496": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "capital-one-101089240256": {
+    "first_seen": "2026-12-23T15:55:20Z"
+  },
+  "ford-73971": {
+    "first_seen": "2026-12-23T15:55:20Z"
   }
 }

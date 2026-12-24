@@ -17011,8 +17011,8 @@
   },
   {
     "date": "2026-12-24",
-    "recorded_at": "2026-12-24T05:34:32Z",
-    "total_jobs": 5985,
+    "recorded_at": "2026-12-24T13:32:50Z",
+    "total_jobs": 5986,
     "companies_with_jobs": 97,
     "comparable_jobs": {
       "adobe:workday": 22,
@@ -17071,7 +17071,7 @@
       "mastercard:workday": 1,
       "mckinsey:mckinsey": 16,
       "meta:custom_meta": 26,
-      "microsoft:custom_microsoft": 3,
+      "microsoft:custom_microsoft": 4,
       "modal:ashby": 20,
       "mongodb:greenhouse": 67,
       "morgan-stanley:workday": 28,

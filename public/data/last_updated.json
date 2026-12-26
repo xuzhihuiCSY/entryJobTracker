@@ -1,13 +1,17 @@
 {
-  "last_updated": "2026-12-26T12:42:22Z",
-  "last_attempted": "2026-12-26T12:42:22Z",
-  "sync_status": "success",
-  "total_jobs": 5968,
+  "last_updated": "2026-12-26T15:03:00Z",
+  "last_attempted": "2026-12-26T15:03:00Z",
+  "sync_status": "partial",
+  "total_jobs": 5956,
   "big_tech_jobs": 720,
   "fresh_24h_jobs": 9,
-  "sources_synced": 6,
-  "sources_attempted": 6,
-  "sources_failed": 0,
-  "failed_companies": [],
-  "full_description_jobs": 5957
+  "sources_synced": 83,
+  "sources_attempted": 86,
+  "sources_failed": 3,
+  "failed_companies": [
+    "amd",
+    "cursor",
+    "pepsico"
+  ],
+  "full_description_jobs": 5945
 }

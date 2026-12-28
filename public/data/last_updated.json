@@ -1,17 +1,15 @@
 {
-  "last_updated": "2026-12-28T19:18:19Z",
-  "last_attempted": "2026-12-28T19:18:19Z",
+  "last_updated": "2026-12-28T19:52:06Z",
+  "last_attempted": "2026-12-28T19:52:06Z",
   "sync_status": "partial",
-  "total_jobs": 5927,
+  "total_jobs": 5909,
   "big_tech_jobs": 706,
-  "fresh_24h_jobs": 22,
-  "sources_synced": 83,
-  "sources_attempted": 86,
-  "sources_failed": 3,
+  "fresh_24h_jobs": 65,
+  "sources_synced": 14,
+  "sources_attempted": 15,
+  "sources_failed": 1,
   "failed_companies": [
-    "amd",
-    "cursor",
-    "pepsico"
+    "oliver-wyman"
   ],
-  "full_description_jobs": 5916
+  "full_description_jobs": 5899
 }

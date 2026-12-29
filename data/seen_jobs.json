@@ -373240,5 +373240,26 @@
   },
   "microsoft-1970393557159027": {
     "first_seen": "2026-12-29T14:46:55Z"
+  },
+  "cloudflare-8518255": {
+    "first_seen": "2026-12-29T16:41:30Z"
+  },
+  "snowflake-38c3c584-a906-496a-baad-18001788a44a": {
+    "first_seen": "2026-12-29T16:41:30Z"
+  },
+  "oracle-353892": {
+    "first_seen": "2026-12-29T16:41:30Z"
+  },
+  "waymo-8518007": {
+    "first_seen": "2026-12-29T16:41:30Z"
+  },
+  "perplexity-941866a9-b1aa-4b2d-ba21-91b8e07c68d4": {
+    "first_seen": "2026-12-29T16:41:30Z"
+  },
+  "paypal-r0139943": {
+    "first_seen": "2026-12-29T16:41:30Z"
+  },
+  "together-ai-5335449007": {
+    "first_seen": "2026-12-29T16:41:30Z"
   }
 }

@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-29T23:17:46Z",
-  "last_attempted": "2026-12-29T23:17:46Z",
+  "last_updated": "2026-12-30T05:43:00Z",
+  "last_attempted": "2026-12-30T05:43:00Z",
   "sync_status": "success",
-  "total_jobs": 5894,
-  "big_tech_jobs": 704,
-  "fresh_24h_jobs": 19,
+  "total_jobs": 5890,
+  "big_tech_jobs": 700,
+  "fresh_24h_jobs": 14,
   "sources_synced": 6,
   "sources_attempted": 6,
   "sources_failed": 0,
   "failed_companies": [],
-  "full_description_jobs": 5886
+  "full_description_jobs": 5882
 }
